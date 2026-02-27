@@ -1,0 +1,37 @@
+{
+	"name": "creatingparcelapp",
+	"version": "1.0.0",
+	"description": "ParcelApp",
+	"keywords": [
+		"parcel",
+		"react"
+	],
+	"homepage": "https://github.com/Ashu-Codez/React-Programing#readme",
+	"bugs": {
+		"url": "https://github.com/Ashu-Codez/React-Programing/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Ashu-Codez/React-Programing.git"
+	},
+	"license": "ISC",
+	"author": "Ashutosh",
+	"type": "commonjs",
+	"scripts": {
+		"test": "jest",
+		"start": "parcel index.html",
+		"build": "parcel build index.html"
+	},
+	"devDependencies": {
+		"parcel": "^2.16.4"
+	},
+	"dependencies": {
+		"react": "^19.2.4",
+		"react-dom": "^19.2.4"
+	},
+	"browserslist": [
+		"> 0.5%",
+		"last 2 versions",
+		"not dead"
+	]
+}
